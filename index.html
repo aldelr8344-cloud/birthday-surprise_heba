@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Surprise</title>
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stayle.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</head>
+<body>
+  <div id="scene">
+    <h2 id="title">Birthday Surprise</h2>
+
+    <!-- المرحلة 1: القوس والسهم والقلب -->
+    <div id="stage1">
+      <div id="heart" class="heart"></div>
+
+      <div id="bow-wrap">
+        <svg id="bow" viewBox="0 0 80 160" width="90">
+          <path id="bow-path" d="M55 8 Q8 80 55 152" fill="none" stroke="#e8d5b0" stroke-width="9" stroke-linecap="round"/>
+          <line id="string" x1="55" y1="8" x2="55" y2="152" stroke="#f5f0e6" stroke-width="2.5"/>
+          <rect x="48" y="68" width="14" height="24" rx="3" fill="#c4a574"/>
+        </svg>
+      </div>
+
+      <div id="arrow">
+        <svg viewBox="0 0 140 32" width="130">
+          <defs>
+            <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff3c4"/>
+              <stop offset="1" stop-color="#d4a12a"/>
+            </linearGradient>
+          </defs>
+          <!-- الريش -->
+          <path d="M2 4 L20 4 L34 16 L16 16 Z" fill="#f8bbd0"/>
+          <path d="M2 28 L20 28 L34 16 L16 16 Z" fill="#ec407a"/>
+          <path d="M8 8 L22 16 M8 24 L22 16" stroke="#fff" stroke-width="1" opacity="0.7"/>
+          <!-- العصاية الدهبي -->
+          <rect x="14" y="14.2" width="104" height="3.6" rx="1.8" fill="url(#gold)"/>
+          <!-- راس السهم على شكل قلب -->
+          <path d="M138 16 C130 27 112 30 112 21 C112 18 115 16 118 16 C115 16 112 14 112 11 C112 2 130 5 138 16 Z" fill="#ff4d7d" stroke="#fff3c4" stroke-width="1.5"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- المرحلة 2: الكيكة والتأثيرات -->
+    <div id="stage2">
+      <div id="fx"></div>
+
+      <div id="cake">
+        <div class="tier t3">
+          <div class="frost"></div>
+          <div class="candle c1"><span class="flame"></span></div>
+          <div class="candle c2"><span class="flame"></span></div>
+          <div class="candle c3"><span class="flame"></span></div>
+        </div>
+        <div class="tier t2">
+          <div class="frost"></div>
+        </div>
+        <div class="tier t1">
+          <div class="frost"></div>
+        </div>
+        <div class="plate"></div>
+      </div>
+
+      <h1 id="msg">Happy Birthday</h1>
+    </div>
+
+    <!-- الظرف والكرت -->
+    <div id="letter" hidden>
+      <button id="envelope" aria-label="افتح الظرف">
+        <span class="flap"></span>
+        <span class="seal">هبه</span>
+      </button>
+      <p id="hint">دوسي على الختم 💌</p>
+
+
+<div id="card" dir="rtl" hidden>
+  <h3>إلى هبه ❤</h3>
+
+  <p>كل سنة وإنتي طيبة يا هبوشتي، يا روح قلبي وأجمل حاجة في أيامي ❤️🥹</p>
+
+  <p>عارفة يا كوتي؟ النهارده مش يوم عادي بالنسبالي، ده اليوم اللي اتولدت فيه واحدة من أجمل النعم اللي ربنا رزقني بيها، واحدة وجودها لوحده بيخلّي الدنيا ألطف وأحلى. كل سنة وإنتي حبيبتي وصاحبتي وقطعة من قلبي يا لولو ❤️</p>
+
+  <p>أنا عارف إني مقصر معاكي النهارده، وعارف إنك كنتي تستاهلي اهتمام ووقت وهدية تليق بيكي، بس والله يا مزتي الموضوع مش بإيدي. الامتحانات واخدة كل وقتي وتفكيري، ومكنتش فاضي زي ما كنت أتمنى، ومقدرتش حتى أكلمك وأحتفل معاكي بالطريقة اللي كنت عايزها.</p>
+
+  <p>بس عايزك تعرفي إن انشغالي عمره ما كان معناه إنك مش في بالي، ولا إن يومك مش فارق معايا. إنتي ليكي مكانة عندي أكبر من أي هدية، وأغلى من أي حاجة ممكن أشتريها.</p>
+
+  <p>حقك عليا يا هبلتي 😂❤️، ووعد مني إننا نعوض اليوم ده بفرحة تليق بيكي، والهدية لسه ليها ميعادها، متفتكريش إني هفلت منك كده 😂🎁</p>
+
+  <p>يا رب سنتك الجديدة تكون مليانة ضحك ونجاح وراحة بال، وتحققي فيها كل اللي نفسك فيه، وربنا يفضل مطمن قلبي عليكي ويبعد عنك أي زعل.</p>
+
+  <p>كل سنة وإنتي حبيبتي، وكل سنة وإنتي هبوشتي وكوتي ولولو ومزتي ودلوعتي وهبلتي اللي مش هتتغير أبداً 😂❤️</p>
+
+  <p>بحبك يا هبه، ويمكن الكلام مهما كتر مش هيعرف يوصف إنتي غالية عندي قد إيه. ❤️</p>
+
+  <p>عيد ميلاد سعيد يا أجمل صدفة وأحلى حكاية في حياتي. 🎂❤️</p>
+
+  <p>من الشخص اللي بيحبك وبيفتكرك حتى وسط زحمة امتحاناته ❤️</p>
+
+  <button id="close">اقفل</button>
+</div>
+</div>
+
+
+    <!-- الأغنية: حط ملف اسمه song.mp3 جنب الملف ده -->
+    <audio id="song" src="song.mp3" loop preload="auto"></audio>
+
+    <button id="start">اضغط للبدء 🎁</button>
+    <button id="replay" hidden>إعادة ↺</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
